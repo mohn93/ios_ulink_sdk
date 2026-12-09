@@ -6,10 +6,10 @@ The ULink iOS SDK provides a comprehensive solution for creating, managing, and 
 
 ULink ships native SDKs for every major mobile platform:
 
-- **iOS** — [`ULinkSDK`](https://docs.ulink.ly/getting-started/ios) (CocoaPods + SPM)
-- **Android** — [`ly.ulink:ulink-sdk`](https://docs.ulink.ly/getting-started/android) (Maven Central)
-- **Flutter** — [`flutter_ulink_sdk`](https://docs.ulink.ly/getting-started/flutter) (pub.dev)
-- **React Native / Expo** — [`@ulinkly/react-native`](https://docs.ulink.ly/getting-started/react-native) (npm)
+- **iOS** — [`ULinkSDK`](https://docs.ulink.ly/getting-started/ios?utm_source=github&utm_medium=readme&utm_campaign=sdk-ios) (CocoaPods + SPM)
+- **Android** — [`ly.ulink:ulink-sdk`](https://docs.ulink.ly/getting-started/android?utm_source=github&utm_medium=readme&utm_campaign=sdk-ios) (Maven Central)
+- **Flutter** — [`flutter_ulink_sdk`](https://docs.ulink.ly/getting-started/flutter?utm_source=github&utm_medium=readme&utm_campaign=sdk-ios) (pub.dev)
+- **React Native / Expo** — [`@ulinkly/react-native`](https://docs.ulink.ly/getting-started/react-native?utm_source=github&utm_medium=readme&utm_campaign=sdk-ios) (npm)
 
 ## Features
 
@@ -30,7 +30,7 @@ Using Claude Code, Cursor, Codex, or another AI coding agent? Install the ULink 
 npx skills add https://ulink.ly
 ```
 
-Then ask your assistant to **"setup ulink"** — it'll detect your Xcode project, configure your ULink dashboard, set up Associated Domains and URL schemes in `Info.plist`, and verify Universal Links. Works with 50+ AI agents via the [open agent-skills CLI](https://github.com/vercel-labs/skills). [Learn more →](https://docs.ulink.ly/getting-started/ai-setup)
+Then ask your assistant to **"setup ulink"** — it'll detect your Xcode project, configure your ULink dashboard, set up Associated Domains and URL schemes in `Info.plist`, and verify Universal Links. Works with 50+ AI agents via the [open agent-skills CLI](https://github.com/vercel-labs/skills). [Learn more →](https://docs.ulink.ly/getting-started/ai-setup?utm_source=github&utm_medium=readme&utm_campaign=sdk-ios)
 
 ## Requirements
 
@@ -176,7 +176,7 @@ Task {
 
 #### Idempotent Link Creation
 
-Pass `externalId` to avoid creating duplicates when the same share button is tapped repeatedly. ULink scopes the key to your project — repeat calls return the existing link instead of creating a new one. See the [docs](https://docs.ulink.ly/create-links/idempotent-link-creation) for full semantics.
+Pass `externalId` to avoid creating duplicates when the same share button is tapped repeatedly. ULink scopes the key to your project — repeat calls return the existing link instead of creating a new one. See the [docs](https://docs.ulink.ly/create-links/idempotent-link-creation?utm_source=github&utm_medium=readme&utm_campaign=sdk-ios) for full semantics.
 
 ```swift
 let parameters = ULinkParameters.unified(
@@ -277,7 +277,7 @@ For universal links, add associated domains to your app's entitlements:
 </array>
 ```
 
-To check that your domain serves a valid `apple-app-site-association` file and that Apple's CDN has the current copy, use the free [AASA validator](https://ulink.ly/tools/apple-app-site-association-validator). To check a link end to end, use the [deep link tester](https://ulink.ly/tools/deep-link-tester).
+To check that your domain serves a valid `apple-app-site-association` file and that Apple's CDN has the current copy, use the free [AASA validator](https://ulink.ly/tools/apple-app-site-association-validator?utm_source=github&utm_medium=readme&utm_campaign=sdk-ios). To check a link end to end, use the [deep link tester](https://ulink.ly/tools/deep-link-tester?utm_source=github&utm_medium=readme&utm_campaign=sdk-ios).
 
 ## Session Management
 
@@ -372,4 +372,4 @@ MIT License. See LICENSE file for details.
 
 ## Support
 
-For support, please contact support@ulink.ly or visit our documentation at https://docs.ulink.ly
+For support, please contact support@ulink.ly or visit our documentation at [https://docs.ulink.ly](https://docs.ulink.ly/?utm_source=github&utm_medium=readme&utm_campaign=sdk-ios)
